@@ -5,6 +5,9 @@
 ## vm
 
 ![image](https://github.com/user-attachments/assets/0c4591d0-dfef-4347-9f08-0d9b4befb5e3)
+![image](https://github.com/user-attachments/assets/26541361-d31c-4a54-994d-252f1de0603f)
+![image](https://github.com/user-attachments/assets/d5b6cf00-5054-462c-bfc6-703b070e2fff)
+
 
 ## node
 
